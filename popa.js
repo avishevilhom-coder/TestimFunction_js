@@ -2,7 +2,6 @@ const ps = require('prompt-sync');
 const prompt = ps();
 
 
-/*
 
 const tasks = [
     { 
@@ -183,4 +182,4 @@ default:
 }
 
 }while (ChoiseDva !== 5);
-*/      
+  
